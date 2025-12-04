@@ -524,10 +524,10 @@ struct Demo : SokolEngine {
 		fs_params.u_light_pos[2]=light_pos.z;
 		fs_params.u_cam_pos[0]=cam_pos.x;
 		fs_params.u_cam_pos[1]=cam_pos.y;
-		fs_params.u_cam_pos[2]=cam_pos.z;
-		fs_params.u_specular_intensity = 0.3;
-		fs_params.u_amdient_intensity = 0.2;
-		fs_params.u_defuse_intensity = 0.7;
+		fs_params.u_cam_pos[2] = cam_pos.z;
+		//fs_params.u_ambient_intensity = 0.2;
+		//fs_params.u_diffuse_intensity = 0.7;
+		//fs_params.u_specular_intensity = 0.7;
 		sg_apply_uniforms(UB_fs_params, SG_RANGE(fs_params));
 
 		for(const auto& o:objects) {

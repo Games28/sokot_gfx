@@ -62,9 +62,6 @@ SOKOL_SHDC_ALIGN(16) typedef struct fs_params_t {
     uint8_t _pad_12[4];
     float u_cam_pos[3];
     uint8_t _pad_28[4];
-    float u_specular_intensity = 0;
-    float u_defuse_intensity = 0;
-    float u_amdient_intensity = 0;
 } fs_params_t;
 #pragma pack(pop)
 /*

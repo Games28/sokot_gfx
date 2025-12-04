@@ -24,9 +24,6 @@
     <ClInclude Include="sokol\return_code.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="sokol\shd.glsl.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
     <ClInclude Include="sokol\sokol_engine.h">
       <Filter>Header Files</Filter>
     </ClInclude>
@@ -52,6 +49,9 @@
       <Filter>Header Files</Filter>
     </ClInclude>
     <ClInclude Include="sokol\sokol\sokol_log.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="sokol\shd.glsl.h">
       <Filter>Header Files</Filter>
     </ClInclude>
   </ItemGroup>

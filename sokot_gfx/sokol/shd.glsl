@@ -25,9 +25,9 @@ void main() {
 layout(binding=1) uniform fs_params{
 	vec3 u_light_pos;
 	vec3 u_cam_pos;
+	float u_amdient_intensity;
+	float u_diffuse_intensity;
 	float u_specular_intensity;
-    float u_defuse_intensity;
-    float u_amdient_intensity;
 };
 
 in vec3 v_pos;
@@ -46,8 +46,8 @@ void main() {
 	vec3 R=reflect(-L, N);
 
 	//diffuse based on tex col?
-	float amb_mag=u_amdient_intensity;
-	float diff_mag=u_defuse_intensity*max(dot(N, L), 0);
+	float amb_mag = u_amdient_intensity;
+	float diff_mag=u_diffuse_intensity*max(dot(N, L), 0);
 	vec4 col=texture(sampler2D(u_tex, u_smp), v_uv);
 	vec3 amb=amb_mag*col.rgb;
 	vec3 diff=diff_mag*col.rgb;
